@@ -52,7 +52,7 @@ Berlaku untuk semua versi. Bedanya ada di bawah: [Mac](#beda-versi-mac) dan [And
 - **Gambar lirik** untuk story atau status, disalin atau disimpan sebagai PNG
 - **Kontrol pemutar:** putar, lompat, acak, ulangi, dan volume khusus aplikasi musiknya
 - **Tembus klik:** mouse melewati widget, dan widget memudar supaya yang di baliknya terbaca
-- **Menghilang saat iklan** di aplikasi Spotify, lalu muncul lagi begitu lagu berikutnya mulai
+- **Menghilang saat iklan** di aplikasi Spotify, lalu muncul lagi begitu lagu berikutnya mulai. Gumam tidak memblokir iklan: iklannya tetap berputar, hanya widgetnya yang sembunyi
 
 | Pil | Album |
 | --- | --- |

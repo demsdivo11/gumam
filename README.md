@@ -4,7 +4,7 @@
 
 <p align="center">Lirik melayang untuk Windows dan Mac, supaya bisa ikut bernyanyi sambil bekerja atau ngoding.</p>
 
-<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh untuk Windows</b></a> · <a href="https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.0"><b>Unduh untuk Mac (versi uji)</b></a></p>
+<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh untuk Windows</b></a> · <a href="https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.1"><b>Unduh untuk Mac (versi uji)</b></a></p>
 
 ![Gumam mode kartu dengan latar kaca di atas editor kode](gambar/kartu.png)
 
@@ -21,7 +21,7 @@ Butuh Windows 10 versi 2004 ke atas, 64-bit. Sejauh ini baru diuji di Windows 10
 
 ## Pasang di Mac (versi uji)
 
-1. Buka [rilis Mac](https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.0), lalu unduh ZIP **Apple-Silicon** untuk chip M1 ke atas, atau **Intel** untuk Mac lama. Cek jenisnya di menu Apple > About This Mac.
+1. Buka [rilis Mac](https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.1), lalu unduh ZIP **Apple-Silicon** untuk chip M1 ke atas, atau **Intel** untuk Mac lama. Cek jenisnya di menu Apple > About This Mac.
 2. Ekstrak, seret **Gumam** ke folder Applications, lalu buka.
 3. macOS akan menahannya karena Gumam belum terdaftar di Apple. Klik **Done**, buka **System Settings > Privacy & Security**, lalu klik **Open Anyway**. Cukup sekali.
 4. Putar lagu di aplikasi Spotify, lalu pilih **OK / Allow** saat macOS bertanya apakah Gumam boleh mengontrol Spotify.

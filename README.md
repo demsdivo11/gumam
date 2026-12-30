@@ -4,7 +4,7 @@
 
 <p align="center">Lirik melayang untuk Windows dan Mac, supaya bisa ikut bernyanyi sambil bekerja atau ngoding.</p>
 
-<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh untuk Windows</b></a> · <a href="https://github.com/demsdivo11/gumam/releases/tag/mac-v0.1.0"><b>Unduh untuk Mac (versi uji)</b></a></p>
+<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh untuk Windows</b></a> · <a href="https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.0"><b>Unduh untuk Mac (versi uji)</b></a></p>
 
 ![Gumam mode kartu dengan latar kaca di atas editor kode](gambar/kartu.png)
 
@@ -21,21 +21,22 @@ Butuh Windows 10 versi 2004 ke atas, 64-bit. Sejauh ini baru diuji di Windows 10
 
 ## Pasang di Mac (versi uji)
 
-1. Buka [rilis Mac](https://github.com/demsdivo11/gumam/releases/tag/mac-v0.1.0), lalu unduh ZIP **Apple-Silicon** untuk chip M1 ke atas, atau **Intel** untuk Mac lama. Cek jenisnya di menu Apple > About This Mac.
+1. Buka [rilis Mac](https://github.com/demsdivo11/gumam/releases/tag/mac-v0.2.0), lalu unduh ZIP **Apple-Silicon** untuk chip M1 ke atas, atau **Intel** untuk Mac lama. Cek jenisnya di menu Apple > About This Mac.
 2. Ekstrak, seret **Gumam** ke folder Applications, lalu buka.
 3. macOS akan menahannya karena Gumam belum terdaftar di Apple. Klik **Done**, buka **System Settings > Privacy & Security**, lalu klik **Open Anyway**. Cukup sekali.
 4. Putar lagu di aplikasi Spotify, lalu pilih **OK / Allow** saat macOS bertanya apakah Gumam boleh mengontrol Spotify.
 
-Butuh macOS 13 ke atas. Versi Mac punya mode Kartu dan Pil, latar kaca, lirik sinkron, kontrol pemutar, tembus klik, dan sembunyi saat iklan. Pintasannya `Control+Option+Command` ditambah `L`, `K`, atau `M`. Versi ini belum dicoba di Mac sungguhan, jadi laporkan bila ada yang tidak beres.
+Butuh macOS 13 ke atas. Memperbarui dari versi lama: keluar dari Gumam, lalu timpa yang ada di Applications. Izin di langkah 3 dan 4 mungkin diminta lagi.
 
 ## Fitur
 
-Daftar lengkap ini untuk versi Windows.
+Berlaku untuk Windows dan Mac. Bedanya ada di [bawah](#beda-versi-mac).
 
 - **Empat mode:** Kartu, Pil (satu baris), Teks (lirik saja), dan Album (sampul besar)
-- **Latar kaca** dengan sudut membulat, tingkat keburaman, dan warna yang bisa diatur
+- **Latar kaca** yang warna dan kepekatannya bisa diatur, atau latar dari sampul, polos, dan tanpa latar
 - **Lirik sinkron** yang bisa diklik untuk lompat ke baris itu, dengan geser waktu per lagu
 - **Huruf Latin** untuk lirik Korea, Mandarin, Jepang, dan lainnya, tanpa internet
+- **Isi warna ala karaoke,** pilihan huruf, dan warna aksen dari sampul
 - **Gambar lirik** untuk story atau status, disalin atau disimpan sebagai PNG
 - **Kontrol pemutar:** putar, lompat, acak, ulangi, dan volume khusus aplikasi musiknya
 - **Tembus klik:** mouse melewati widget, dan widget memudar supaya yang di baliknya terbaca
@@ -51,20 +52,26 @@ Daftar lengkap ini untuk versi Windows.
 
 Lagu, lirik, dan sampul di gambar ini hanya contoh.
 
-## Cara pakai di Windows
+### Beda versi Mac
 
-| Aksi | Caranya |
-| --- | --- |
-| Pindah | Seret widget ke mana saja |
-| Kunci / buka posisi | Klik ikon gembok (muncul saat mouse di atas widget) |
-| Ubah ukuran | Seret sudut kanan bawah |
-| Ganti kartu / pil | Klik dua kali |
-| Mode album | Klik sampul di kartu |
-| Lompat ke satu baris | Klik baris liriknya |
-| Menu | Klik kanan widget atau ikon tray |
-| Tampil / sembunyi | `Ctrl+Alt+Shift+L` |
-| Tembus klik | `Ctrl+Alt+Shift+K` |
-| Ganti mode | `Ctrl+Alt+Shift+M` |
+- Hanya membaca aplikasi Spotify. macOS tidak mengizinkan aplikasi lain membaca lagu dari semua pemutar.
+- Gelombang di mode Pil berupa animasi, tidak mengikuti suara. Untuk itu macOS meminta izin merekam audio.
+- Kaca memakai tiga bahan bawaan macOS (Buram, Jernih, Lembut) dan sudutnya tetap. Di latar lain, sudutnya bisa diatur.
+
+## Cara pakai
+
+| Aksi | Windows | Mac |
+| --- | --- | --- |
+| Pindah | Seret widget ke mana saja | Sama |
+| Kunci / buka posisi | Klik ikon gembok (muncul saat mouse di atas widget) | Sama |
+| Ubah ukuran | Seret sudut kanan bawah | Sama |
+| Ganti kartu / pil | Klik dua kali | Sama |
+| Mode album | Klik sampul di kartu | Sama |
+| Lompat ke satu baris | Klik baris liriknya | Sama |
+| Menu | Klik kanan widget atau ikon tray | Klik kanan widget atau ikon G di bilah menu |
+| Tampil / sembunyi | `Ctrl+Alt+Shift+L` | `Control+Option+Command+L` |
+| Tembus klik | `Ctrl+Alt+Shift+K` | `Control+Option+Command+K` |
+| Ganti mode | `Ctrl+Alt+Shift+M` | `Control+Option+Command+M` |
 
 ## Privasi
 

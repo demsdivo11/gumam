@@ -2,15 +2,15 @@
 
 <h1 align="center">Gumam</h1>
 
-<p align="center">Lirik melayang untuk Windows, supaya bisa ikut bernyanyi sambil bekerja atau ngoding.</p>
+<p align="center">Lirik melayang untuk Windows dan Mac, supaya bisa ikut bernyanyi sambil bekerja atau ngoding.</p>
 
-<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh versi terbaru</b></a></p>
+<p align="center"><a href="https://github.com/demsdivo11/gumam/releases/latest"><b>Unduh untuk Windows</b></a> · <a href="https://github.com/demsdivo11/gumam/releases/tag/mac-v0.1.0"><b>Unduh untuk Mac (versi uji)</b></a></p>
 
 ![Gumam mode kartu dengan latar kaca di atas editor kode](gambar/kartu.png)
 
 Gumam mengikuti lagu yang sedang diputar di aplikasi Spotify atau pemutar lain, lalu menampilkan liriknya di atas jendela apa pun. Gratis, tanpa akun, dan tanpa login.
 
-## Pasang
+## Pasang di Windows
 
 1. Unduh ZIP dari [halaman rilis](https://github.com/demsdivo11/gumam/releases/latest), lalu ekstrak ke folder mana saja.
 2. Buka `Gumam.exe`, lalu putar lagu di aplikasi Spotify. Untuk pemutar lain, ubah "Baca lagu dari" di pengaturan.
@@ -19,7 +19,18 @@ Windows mungkin menampilkan peringatan SmartScreen karena aplikasinya belum puny
 
 Butuh Windows 10 versi 2004 ke atas, 64-bit. Sejauh ini baru diuji di Windows 10 22H2.
 
+## Pasang di Mac (versi uji)
+
+1. Buka [rilis Mac](https://github.com/demsdivo11/gumam/releases/tag/mac-v0.1.0), lalu unduh ZIP **Apple-Silicon** untuk chip M1 ke atas, atau **Intel** untuk Mac lama. Cek jenisnya di menu Apple > About This Mac.
+2. Ekstrak, seret **Gumam** ke folder Applications, lalu buka.
+3. macOS akan menahannya karena Gumam belum terdaftar di Apple. Klik **Done**, buka **System Settings > Privacy & Security**, lalu klik **Open Anyway**. Cukup sekali.
+4. Putar lagu di aplikasi Spotify, lalu pilih **OK / Allow** saat macOS bertanya apakah Gumam boleh mengontrol Spotify.
+
+Butuh macOS 13 ke atas. Versi Mac punya mode Kartu dan Pil, latar kaca, lirik sinkron, kontrol pemutar, tembus klik, dan sembunyi saat iklan. Pintasannya `Control+Option+Command` ditambah `L`, `K`, atau `M`. Versi ini belum dicoba di Mac sungguhan, jadi laporkan bila ada yang tidak beres.
+
 ## Fitur
+
+Daftar lengkap ini untuk versi Windows.
 
 - **Empat mode:** Kartu, Pil (satu baris), Teks (lirik saja), dan Album (sampul besar)
 - **Latar kaca** dengan sudut membulat, tingkat keburaman, dan warna yang bisa diatur
@@ -40,7 +51,7 @@ Butuh Windows 10 versi 2004 ke atas, 64-bit. Sejauh ini baru diuji di Windows 10
 
 Lagu, lirik, dan sampul di gambar ini hanya contoh.
 
-## Cara pakai
+## Cara pakai di Windows
 
 | Aksi | Caranya |
 | --- | --- |
@@ -58,12 +69,12 @@ Lagu, lirik, dan sampul di gambar ini hanya contoh.
 ## Privasi
 
 - Judul, artis, album, dan durasi lagu dikirim ke [lrclib.net](https://lrclib.net) untuk mencari lirik. Tidak ada data lain yang dikirim.
-- Gelombang di mode Pil dihitung di memori dari suara yang keluar dari PC. Tidak direkam, dan bisa dimatikan di pengaturan.
-- Pengaturan dan lirik yang pernah dibuka tersimpan di folder `data` di sebelah aplikasi.
+- Di Windows, gelombang di mode Pil dihitung di memori dari suara yang keluar dari PC. Tidak direkam, dan bisa dimatikan di pengaturan.
+- Pengaturan dan lirik yang pernah dibuka tersimpan di folder `data` di sebelah aplikasi (Windows) atau di `~/Library/Application Support/Gumam` (Mac).
 
 ## Hapus aplikasi
 
-Matikan "Jalan otomatis saat Windows menyala" di pengaturan bila pernah dinyalakan, tutup Gumam dari ikon tray, lalu hapus foldernya.
+Matikan "Jalan otomatis saat Windows menyala" di pengaturan bila pernah dinyalakan, tutup Gumam dari ikon tray, lalu hapus foldernya. Di Mac, matikan "Buka saat login", keluar dari Gumam lewat ikon di bilah menu, lalu hapus dari Applications.
 
 ## Keterbatasan
 
